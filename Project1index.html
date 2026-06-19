@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive User Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="main-container">
+        <h2>Share Your Feedback</h2>
+        <form id="feedback-form" novalidate>
+            <div class="form-group">
+                <label for="username">Name:</label>
+                <input type="text" id="username" name="username" data-tooltip="Enter your full name">
+                <span class="error-msg" id="name-error"></span>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" data-tooltip="Enter a valid email address">
+                <span class="error-msg" id="email-error"></span>
+            </div>
+            <div class="form-group">
+                <label for="comments">Comments (<span id="char-count">0</span>/200):</label>
+                <textarea id="comments" name="comments" maxlength="200" data-tooltip="Keep it under 200 characters"></textarea>
+                <span class="error-msg" id="comments-error"></span>
+            </div>
+            <button type="submit">Submit Feedback</button>
+        </form>
+        <div id="tooltip" class="hidden-tooltip"></div>
+        <hr>
+        <h3>Submitted Feedback</h3>
+        <div id="feedback-display">
+            </div>
+    </div>
+    <script src="cp_1.js"></script>
+</body>
+</html>
