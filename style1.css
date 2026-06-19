@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 40px;
+}
+.container {
+    max-width: 500px;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin: 0 auto;
+}
+.form-group {
+    margin-bottom: 15px;
+    position: relative;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+textarea {
+    height: 80px;
+    resize: none;
+}
+button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover {
+    background-color: #218838;
+}
+.error-msg {
+    color: #dc3545;
+    font-size: 12px;
+    display: block;
+    margin-top: 5px;
+}
+#tooltip {
+    position: absolute;
+    background: #333;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    pointer-events: none; /* Stops tooltip from interfering with mouse tracking */
+    transition: opacity 0.2s ease;
+    z-index: 1000;
+}
+.hidden-tooltip {
+    opacity: 0;
+    visibility: hidden;
+}
+.visible-tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+.feedback-card {
+    background: #e9ecef;
+    padding: 10px;
+    border-left: 4px solid #007bff;
+    margin-top: 10px;
+    border-radius: 0 4px 4px 0;
+}
+.feedback-card h4 {
+    margin: 0 0 5px 0;
+}
+.feedback-card span {
+    font-weight: normal;
+    font-size: 12px;
+    color: #6c757d;
+}
